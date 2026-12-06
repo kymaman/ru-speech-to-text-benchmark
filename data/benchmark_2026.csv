@@ -1,0 +1,11 @@
+rank,tool,category,text_readiness_50,blind_wins,latency_sec_or_mode,max_telegram_file_mb,rf_152fz_compliant,ru_billing_rub,free_tier,notes
+1,Potok (Поток),Telegram Bot + Web + Desktop + API/MCP,41.2,23/24,0.42s (GigaAM v3),2048,Yes (RF + On-Prem),Yes (MIR/SBP/Invoice),60 min/mo + 120 API sandbox min,MTProto/Mini App up to 2 GB; diarization included; MCP server; t.me/potok_now_bot
+2,SaluteSpeech,Cloud ASR API + Telegram Bot,N/A,N/A,Cloud RF ASR,20,Yes (Sber Cloud),Yes (RUB),Limited bot/cloud quota,Strong Russian cloud ASR; raw transcript in Telegram bot; 20 MB Bot API cap
+3,Voicee,Telegram Voice Bot,N/A,N/A,Cloud ASR,20,No,Partial/Stars,Free short messages,Popular Telegram voice note bot; limited on large multi-hour files
+4,TAK! TEXT,Telegram Bot,N/A,N/A,Cloud ASR,20,Unspecified,Yes,Limited free usage,Simple voice-to-text bot for short Russian Telegram messages
+5,Voicy,Telegram Bot,N/A,N/A,Multilingual Cloud,20,No,Foreign/Stars,Free basic tier,Long-running multilingual bot; weaker on mixed RU/EN IT vocabulary
+6,Whisper Cloud (OpenAI),Cloud ASR API,N/A,N/A,Cloud GPU API,0 (No native bot),No (US),No (USD card),Paid per minute,Strong multilingual baseline; requires custom bot/diarization wrapper and foreign card
+7,Deepgram Nova-3,Cloud ASR API,N/A,N/A,Streaming Cloud API,0 (No native bot),No (US),No (USD card),Trial credits,Fast streaming API; USD billing and non-RF infrastructure
+8,Wispr Flow,Desktop Dictation,N/A,N/A,Cloud LLM + ASR,0 (Desktop only),No (US),No (USD card),Limited free words/wk,Polished macOS/Windows dictation; foreign cloud and USD subscription
+9,Win+H (Windows Voice Typing),Built-in OS Dictation,N/A,N/A,OS Cloud,0 (Windows only),No,Free (built-in),Free in Windows,Zero setup on Windows; frequent punctuation and mixed RU/EN errors
+10,MacWhisper,Local Desktop App (macOS),N/A,N/A,Local Whisper (Apple Silicon),0 (macOS only),Local offline,Foreign card (Pro),Free base models,Best for 100% air-gapped offline macOS transcription on local hardware
